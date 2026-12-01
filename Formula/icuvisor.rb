@@ -5,12 +5,12 @@
 class Icuvisor < Formula
   desc "MCP server connecting intervals.icu training data to AI assistants."
   homepage "https://icuvisor.app"
-  version "1.10.0"
+  version "1.11.0"
   license "MIT"
 
   on_macos do
-    url "https://github.com/ricardocabral/icuvisor/releases/download/v1.10.0/icuvisor_1.10.0_macos_universal.tar.gz"
-    sha256 "7dc1dbdd3a273152addc4b7bce5ed533873771b9f5d87abfe676729c1598ed99"
+    url "https://github.com/ricardocabral/icuvisor/releases/download/v1.11.0/icuvisor_1.11.0_macos_universal.tar.gz"
+    sha256 "8a679b6174da6141f20e435311c9a202eda3da113dfc4d3b4486e1f4e61ffafb"
 
     define_method(:install) do
       bin.install "icuvisor"
@@ -19,15 +19,15 @@ class Icuvisor < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ricardocabral/icuvisor/releases/download/v1.10.0/icuvisor_1.10.0_linux_amd64.tar.gz"
-      sha256 "c99b76dd329005082cc0f2de489cbee657b7586e61465c2869f30a21c23ca879"
+      url "https://github.com/ricardocabral/icuvisor/releases/download/v1.11.0/icuvisor_1.11.0_linux_amd64.tar.gz"
+      sha256 "c82d47f7f2a5b478176978825e7962bcc75dec7a1aff14cd2768c973e3252a59"
       define_method(:install) do
         bin.install "icuvisor"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ricardocabral/icuvisor/releases/download/v1.10.0/icuvisor_1.10.0_linux_arm64.tar.gz"
-      sha256 "50a02989c78c414c1961ad2f693bfead09265ec71025fa847696be8c5106c4fc"
+      url "https://github.com/ricardocabral/icuvisor/releases/download/v1.11.0/icuvisor_1.11.0_linux_arm64.tar.gz"
+      sha256 "6d65663a2702b4f1d2d99050149d9e233b19ad3efc9cbce1381214712fe8e1d8"
       define_method(:install) do
         bin.install "icuvisor"
       end
